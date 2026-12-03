@@ -219,12 +219,14 @@
 
 <div align="center">
 
-<table>
-  <tr>
-    <td><img src="https://github-readme-stats.vercel.app/api?username=cyril-pierro&show_icons=true&hide_border=true&bg_color=07080C&title_color=BEF264&icon_color=67E8F9&text_color=9AA1AD&rank_icon=github" alt="GitHub stats for cyril-pierro" /></td>
-    <td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cyril-pierro&layout=compact&hide_border=true&bg_color=07080C&title_color=BEF264&text_color=9AA1AD&langs_count=8" alt="Top languages" /></td>
-  </tr>
-</table>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=cyril-pierro&theme=github_dark" alt="GitHub profile summary for cyril-pierro: contributions, public repos and account age" width="100%" />
+
+<br/><br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=cyril-pierro&theme=github_dark" alt="Top languages by repository" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=cyril-pierro&theme=github_dark" alt="Top languages by commit" />
+
+<br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=cyril-pierro&hide_border=true&background=07080C&ring=BEF264&fire=BEF264&currStreakLabel=BEF264&currStreakNum=BEF264&sideNums=67E8F9&sideLabels=9AA1AD&dates=6A7280&stroke=1F2430" alt="GitHub streak" />
 
