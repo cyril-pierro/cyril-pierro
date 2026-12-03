@@ -1,67 +1,47 @@
-<!-- Profile Header -->
-<p align="center">
-  <img
-    src="https://github.com/cyril-pierro.png"
-    width="180"
-    height="180"
-    alt="Per Badasu - Software Engineer"
-    style="border-radius: 50%; border: 4px solid #0366d6;"
-  />
-</p>
+<div align="center">
 
-<h1 align="center">Per Badasu</h1>
+<img src="https://raw.githubusercontent.com/cyril-pierro/cyril-pierro/main/assets/hero.svg" alt="Per Badasu — Senior Software Engineer building scalable backends, modern web apps and production AI systems" width="100%" />
 
-<h3 align="center" style="color: #586069; font-weight: 400; margin-top: 0.5em;">
-  Senior Software Engineer | Full-Stack Developer | AI Engineer
-</h3>
+<br/><br/>
 
-<p align="center" style="font-size: 1.1em; color: #6a737d; margin: 1.5em 0;">
-  Backend Engineering · Frontend Development · AI Systems · DevSecOps · Cloud Infrastructure
-</p>
+<a href="mailto:peter.badasu10@gmail.com?subject=Role%20for%20Per%20Badasu"><img src="https://img.shields.io/badge/Open%20to%20work-BEF264?style=for-the-badge&logo=statuspage&logoColor=0A0C12" alt="Open to work" /></a>
+<a href="mailto:peter.badasu10@gmail.com?subject=Role%20for%20Per%20Badasu"><img src="https://img.shields.io/badge/Hire%20me-BEF264?style=for-the-badge&logo=gmail&logoColor=0A0C12" alt="Hire me" /></a>
+<a href="https://www.linkedin.com/in/per-badasu-3380a9247"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/cyril-pierro"><img src="https://img.shields.io/badge/GitHub-07080C?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://cyril-pierro-ten.vercel.app"><img src="https://img.shields.io/badge/Portfolio-07080C?style=for-the-badge&logo=vercel&logoColor=BEF264" alt="Portfolio" /></a>
+<a href="https://www.sciencedirect.com/science/article/abs/pii/S1093326326000641"><img src="https://img.shields.io/badge/Elsevier%20paper-BEF264?style=for-the-badge" alt="Elsevier paper" /></a>
 
-<p align="center" style="margin: 2em 0;">
-  <a href="https://github.com/cyril-pierro">
-    <img src="https://img.shields.io/badge/GitHub-cyril--pierro-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
-  </a>
-</p>
+<br/><br/>
 
----
-
-## 👨‍💻 Professional Summary
-
-<p style="font-size: 1.05em; line-height: 1.8;">
-Results-driven Software Engineer with <strong>6+ years of professional experience</strong> designing and delivering scalable software applications, backend services, APIs, distributed systems, and AI-powered solutions across diverse industries.
-</p>
-
-<p style="font-size: 1.05em; line-height: 1.8;">
-Proven expertise across the complete software development lifecycle—from requirements analysis and system architecture to implementation, testing, deployment automation, and production support. Demonstrated ability to solve complex technical challenges while delivering reliable, secure, and maintainable enterprise-grade software solutions.
-</p>
-
-<p style="font-size: 1.05em; line-height: 1.8;">
-Core competencies include backend and full-stack engineering, artificial intelligence and machine learning, cloud infrastructure and DevSecOps practices, database design, and engineering automation.
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=BEF264&center=true&vCenter=true&width=820&lines=6%2B+years+shipping+scalable+backends+%26+AI+systems%3BRAG+%C2%B7+Multi-agent+%C2%B7+Real-time+APIs+%C2%B7+DevSecOps%3BBuilding+software+that+thinks%2C+scales%2C+and+ships." alt="Typing SVG" />
 
 <br/>
 
-## 💼 Core Competencies
+<img src="https://raw.githubusercontent.com/cyril-pierro/cyril-pierro/main/assets/divider.svg" alt="" width="100%" />
+
+</div>
+
+## 🧭 Why hire me
 
 <table>
   <tr>
-    <td width="50%">
-      <ul style="font-size: 1.05em; line-height: 2;">
-        <li>⚙️ Scalable API design, microservices architecture, and distributed systems</li>
-        <li>🤖 AI-powered applications, RAG pipelines, and multi-agent systems</li>
-        <li>🎨 Modern web applications with React, TypeScript, and Next.js</li>
-        <li>📱 Cross-platform mobile development with React Native</li>
-      </ul>
+    <td width="50%" valign="top">
+      <h3>🏗️ I build backends that scale</h3>
+      <p><strong>6+ years</strong> designing REST APIs, microservices and distributed systems — event-driven flows, async processing and hardened auth. I ship Python (FastAPI, Django), Go and Node services that hold up in production, from schema design to deployment.</p>
     </td>
-    <td width="50%">
-      <ul style="font-size: 1.05em; line-height: 2;">
-        <li>🔐 DevSecOps practices and secure CI/CD pipeline implementation</li>
-        <li>🗄️ Database architecture, optimization, and data modeling</li>
-        <li>☁️ Cloud infrastructure (AWS, Azure), containerization, and IaC</li>
-        <li>📚 Continuous learning and staying current with emerging technologies</li>
-      </ul>
+    <td width="50%" valign="top">
+      <h3>🤖 I ship AI to production</h3>
+      <p>Retrieval-augmented generation, semantic search, multi-agent orchestration and voice interfaces — plus the <strong>evaluation layer</strong> that keeps answers honest. LangChain, PyTorch and pgvector, wired into real APIs instead of notebooks.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔐 I automate the delivery</h3>
+      <p>Secure CI/CD, infrastructure as code, containers and observability from commit to production. AWS, Azure, Docker, Kubernetes, Terraform, Prometheus, Grafana and SigNoz — security built into the pipeline, not bolted on at the end.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📄 I publish research</h3>
+      <p>Author of <em>Structured Entropy Analysis (SEA)</em>, a computational framework for latent biomolecular insights in molecular dynamics, published with <strong>Elsevier</strong> in February 2026 — backed by an open, scriptable CLI.</p>
     </td>
   </tr>
 </table>
@@ -70,190 +50,63 @@ Core competencies include backend and full-stack engineering, artificial intelli
 
 ---
 
-<br/>
-
-## 🚀 Technical Expertise
+## 🧱 Proof of work — selected builds
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-
-### ⚙️ Backend & Distributed Systems
-
-- RESTful APIs and microservices architecture
-- Python (FastAPI, Django), Node.js (Express), Go (Gin)
-- Event-driven architectures and asynchronous processing
-- OAuth 2.0, JWT authentication, and API security
-- High-performance, scalable backend services
-
-<br/>
-
-### 🎨 Frontend Engineering
-
-- React, React Hooks, and modern JavaScript (ES6+)
-- Next.js, TypeScript, and server-side rendering
-- Responsive UI/UX design and accessibility standards
-- Component-based architecture and state management
-- Seamless frontend-backend integration
-
-<br/>
-
-### 📱 Mobile Development
-
-- React Native for iOS and Android
-- Cross-platform mobile application architecture
-- RESTful API integration and offline-first design
-- Mobile performance optimization and testing
-
-    </td>
-    <td width="50%" valign="top">
-
-### 🤖 AI & Machine Learning
-
-- Large Language Model (LLM) application development
-- Retrieval-Augmented Generation (RAG) systems
-- Multi-agent AI systems and orchestration
-- Vector embeddings and semantic search
-- Document processing and intelligent automation
-- AI model evaluation and performance testing
-
-<br/>
-
-### 🔐 DevSecOps & Automation
-
-- CI/CD pipeline design and implementation
-- Infrastructure as Code (Terraform, CloudFormation, Ansible)
-- Security-first development practices and SAST/DAST
-- Automated testing frameworks and quality assurance
-- Container orchestration (Docker, Kubernetes)
-- Application monitoring, logging, and observability (Prometheus, Grafana, SigNoz)
-- Alerting and incident management (Alertmanager)
-- Code quality and security scanning (SonarQube, OWASP ZAP)
-- Dependency vulnerability tracking and management
-- Workflow automation (Apache Airflow, n8n)
-- Shell scripting and automation tooling
-- Configuration management and provisioning (Ansible)
-
-    </td>
+    <th align="left">Project</th>
+    <th align="left">What it does</th>
+    <th align="left">Stack</th>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-
-### 🗄️ Database Engineering
-
-- PostgreSQL and advanced SQL optimization
-- Database schema design and normalization
-- Data modeling and ORM frameworks
-- Vector databases and pgvector for AI applications
-- Firebase Realtime Database and Cloud Firestore
-- ETL pipelines and data processing workflows
-
-    </td>
-    <td width="50%" valign="top">
-
-### ☁️ Cloud & Infrastructure
-
-- Amazon Web Services (AWS): EC2, S3, Lambda, RDS, ECS
-- Microsoft Azure: App Services, Functions, Storage
-- Docker containerization and Kubernetes orchestration
-- Terraform for infrastructure provisioning
-- IAM, security groups, and cloud governance
-- Application deployment and monitoring strategies
-
-      </td>
-
-    </tr>
-  </table>
-
-<br/>
-
----
-
-<br/>
-
-## 🛠️ Technology Stack
-
-<table>
-  <tr>
-    <td width="25%" align="center"><strong>Languages</strong></td>
-    <td width="75%">
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
-        <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
-        <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
-      </p>
-    </td>
+    <td><strong>🎙️ <a href="https://github.com/cyril-pierro/voice-doc-assistant">Voice Document Assistant</a></strong></td>
+    <td>Voice-first RAG over your own documents: real-time audio, semantic retrieval, cited answers and an evaluation harness.</td>
+    <td><code>Python</code> <code>LangChain</code> <code>OpenAI</code> <code>Vector DB</code> <code>FastAPI</code></td>
   </tr>
   <tr>
-    <td align="center"><strong>Frontend</strong></td>
-    <td>
-      <p>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
-        <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
-      </p>
-    </td>
+    <td><strong>🤖 <a href="https://github.com/cyril-pierro/multi-agent-system">Multi-Agent System</a></strong></td>
+    <td>Decomposes goals into sub-tasks and coordinates specialised agents over real-time WebSocket channels.</td>
+    <td><code>Python</code> <code>FastAPI</code> <code>WebSockets</code> <code>LangChain</code> <code>Async</code></td>
   </tr>
   <tr>
-    <td align="center"><strong>Backend & APIs</strong></td>
-    <td>
-      <p>
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/Django_REST-092E20?style=flat-square&logo=django&logoColor=white" alt="Django REST Framework" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-        <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
-        <img src="https://img.shields.io/badge/Gin-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Gin" />
-        <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" alt="GraphQL" />
-        <img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" alt="Celery" />
-      </p>
-    </td>
+    <td><strong>💬 <a href="https://github.com/cyril-pierro/chat_app_system">Real-Time Chat Platform</a></strong></td>
+    <td>WebSocket messaging with auth, presence, delivery and history on Redis and a normalised PostgreSQL schema.</td>
+    <td><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Redis</code></td>
   </tr>
   <tr>
-    <td align="center"><strong>AI & ML</strong></td>
-    <td>
-      <p>
-        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-        <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-        <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
-      </p>
-    </td>
+    <td><strong>🧬 <a href="https://github.com/cyril-pierro/sea-cli">SEA-CLI</a></strong></td>
+    <td>Structured Entropy Analysis over molecular-dynamics data, driven by declarative YAML for reproducible science.</td>
+    <td><code>Python</code> <code>YAML</code> <code>Molecular Dynamics</code> <code>CLI</code></td>
   </tr>
   <tr>
-    <td align="center"><strong>Databases</strong></td>
-    <td>
-      <p>
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-        <img src="https://img.shields.io/badge/Neo4j-008CC1?style=flat-square&logo=neo4j&logoColor=white" alt="Neo4j" />
-        <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
-        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
-        <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
-        <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white" alt="RabbitMQ" />
-      </p>
-    </td>
+    <td><strong>🐳 <a href="https://github.com/cyril-pierro/dim">DIM — Docker Image Migrator</a></strong></td>
+    <td>Moves container images across registries and environments with minimal downtime and reproducible releases.</td>
+    <td><code>Bash</code> <code>Docker</code> <code>Shell</code></td>
   </tr>
   <tr>
-    <td align="center"><strong>Cloud & DevOps</strong></td>
-    <td>
-      <p>
-        <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS" />
-        <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure" />
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-        <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-        <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
-        <img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white" alt="Ansible" />
-        <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-        <img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Apache Airflow" />
-        <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus" />
-        <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana" />
-        <img src="https://img.shields.io/badge/SigNoz-1D212D?style=flat-square&logo=signoz&logoColor=white" alt="SigNoz" />
-        <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white" alt="SonarQube" />
-        <img src="https://img.shields.io/badge/OWASP_ZAP-000000?style=flat-square&logo=owasp&logoColor=white" alt="OWASP ZAP" />
-      </p>
-    </td>
+    <td><strong>☁️ <a href="https://github.com/cyril-pierro/AWS-Resources-Provisioning">AWS Infrastructure Provisioning</a></strong></td>
+    <td>Terraform modules for compute, storage, networking and IAM — infrastructure as versioned, reviewable code.</td>
+    <td><code>Terraform</code> <code>AWS</code> <code>CloudFormation</code></td>
+  </tr>
+  <tr>
+    <td><strong>🔧 <a href="https://github.com/cyril-pierro/Rest_api">Book Management REST API</a></strong></td>
+    <td>Production-ready CRUD service with authentication and PostgreSQL persistence.</td>
+    <td><code>Go</code> <code>Gin</code> <code>PostgreSQL</code> <code>REST</code></td>
+  </tr>
+  <tr>
+    <td><strong>🍔 <a href="https://foodhub.archholdings.com/">Food Hub</a></strong></td>
+    <td>Live food-ordering storefront built for Quantum Group Ltd. — menu, orders and delivery flow.</td>
+    <td><code>Production web app</code> <code>Food ordering</code></td>
+  </tr>
+  <tr>
+    <td><strong>💼 <a href="https://jobs.archholdings.com">Arch Holdings Recruitment Portal</a></strong></td>
+    <td>Live job portal for Arch Holdings — open roles and a clear, mobile-friendly application flow.</td>
+    <td><code>Production web app</code> <code>Recruitment</code></td>
+  </tr>
+  <tr>
+    <td><strong>📊 Sage Trading Distribution System</strong></td>
+    <td>Microservice ERP for marketing, sales, trading and accounts, with Odoo storing cargo, trading and payment data.</td>
+    <td><code>Odoo</code> <code>Microservices</code> <code>ERP</code></td>
   </tr>
 </table>
 
@@ -261,36 +114,142 @@ Core competencies include backend and full-stack engineering, artificial intelli
 
 ---
 
-<br/>
+## 👨‍💻 About me
 
-## 🌟 Featured Projects
-
-| Project | Description |
-|---------|-------------|
-| **💬 Real-Time Chat Application**<br/>[chat_app_system](https://github.com/cyril-pierro/chat_app_system) | Enterprise-grade real-time messaging platform with WebSocket communication, user authentication, and scalable architecture.<br/>**Tech:** Python, FastAPI, WebSockets, PostgreSQL, Redis |
-| **🎙️ Voice Document Assistant**<br/>[voice-doc-assistant](https://github.com/cyril-pierro/voice-doc-assistant) | AI-powered voice assistant leveraging RAG architecture for intelligent document interaction through natural language processing and real-time audio streaming.<br/>**Tech:** Python, LangChain, OpenAI, Vector Databases, FastAPI<br/>**Key Features:** RAG implementation, semantic search, document processing, AI evaluation framework |
-| **🤖 Multi-Agent System**<br/>[multi-agent-system](https://github.com/cyril-pierro/multi-agent-system) | Sophisticated multi-agent orchestration platform that decomposes complex tasks and coordinates specialized AI agents using real-time communication protocols.<br/>**Tech:** Python, FastAPI, WebSockets, LangChain, Async Processing<br/>**Key Features:** Agent orchestration, task decomposition, real-time coordination |
-| **🧬 SEA-CLI - Structured Entropy Analysis Tool**<br/>[sea-cli](https://github.com/cyril-pierro/sea-cli) | Command-line utility for performing Structured Entropy Analysis on molecular dynamics simulation data with YAML-based configuration.<br/>**Tech:** Python, YAML, Molecular Dynamics, CLI |
-| **🐳 DIM - Docker Image Migrator**<br/>[dim](https://github.com/cyril-pierro/dim) | Automated Docker image migration tool for transferring container images across environments with minimal downtime.<br/>**Tech:** Bash, Docker, Shell Scripting, DevOps Automation |
-| **☁️ AWS Infrastructure Provisioning**<br/>[AWS-Resources-Provisioning](https://github.com/cyril-pierro/AWS-Resources-Provisioning) | Infrastructure as Code implementation for automated AWS resource provisioning and cloud environment management.<br/>**Tech:** Terraform, AWS, CloudFormation, Infrastructure as Code |
-| **🔧 RESTful API - Book Management System**<br/>[Rest_api](https://github.com/cyril-pierro/Rest_api) | Production-ready RESTful API for book management with CRUD operations, authentication, and database integration.<br/>**Tech:** Go, Gin Framework, PostgreSQL, REST API Design |
+- 🏢 **Now:** Senior Software Engineer with **6+ years** designing and delivering scalable software, backend services and APIs, distributed systems, and AI-powered solutions across diverse industries.
+- 🚀 **Shipped:** Live production platforms — food ordering, recruitment and a Sage-based trading ERP — across the full lifecycle, from requirements and architecture to deployment automation and production support.
+- 🧠 **Building:** Production-grade AI — voice RAG assistants, multi-agent orchestration and evaluation frameworks that keep answers measurable.
+- 📄 **Published:** <em>Structured Entropy Analysis (SEA)</em> in Elsevier, February 2026.
+- 🧭 **Principles:** design for failure · ship in small increments · observability first · secure by default.
+- 🌍 **Looking for:** senior backend / AI engineering roles — remote-friendly, with deep work on distributed systems and applied AI.
 
 <br/>
 
 ---
 
-<br/>
+## 🛰️ How I ship a production AI system
 
-## 🎯 Current Professional Focus
-
-- Architecting and implementing production-grade AI applications and intelligent systems
-- Advancing expertise in distributed systems design and microservices architecture
-- Building secure, automated CI/CD pipelines and cloud-native deployment strategies
-- Deepening knowledge in machine learning operations (MLOps) and AI evaluation frameworks
-- Exploring innovative solutions at the intersection of backend engineering, AI, and cloud infrastructure
+<div align="center">
+  <img src="https://raw.githubusercontent.com/cyril-pierro/cyril-pierro/main/assets/architecture.svg" alt="Architecture: audio or HTTP input to a FastAPI gateway, pgvector retrieval, LLM orchestration and streaming replies, supported by observability and automated delivery" width="100%" />
+  <sub><code>request → retrieval → reasoning → stream, with observability and delivery wrapped around every hop.</code></sub>
+</div>
 
 <br/>
 
 ---
 
+## 🧰 Toolbelt
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=py,ts,js,go,react,nextjs,nodejs,django,docker,kubernetes,aws,azure,terraform,postgres,redis,kafka,git,githubactions,linux,pytorch&theme=dark&perline=10" alt="Python, TypeScript, JavaScript, Go, React, Next.js, Node.js, Django, Docker, Kubernetes, AWS, Azure, Terraform, PostgreSQL, Redis, Kafka, Git, GitHub Actions, Linux, PyTorch" />
+
+</div>
+
+- **Backend & Distributed Systems:** Python · FastAPI · Django REST · Node.js · Express · Go · Gin · GraphQL · OAuth 2.0 / JWT · Celery
+- **AI & Machine Learning:** LLM apps · RAG · Multi-agent systems · Vector embeddings · Semantic search · LangChain · PyTorch · TensorFlow · scikit-learn
+- **Frontend & Mobile:** React · Next.js · TypeScript · React Native · Hooks & state · Accessibility
+- **Cloud & Infrastructure:** AWS · Azure · Docker · Kubernetes · Terraform · Ansible · IAM · Cloud governance
+- **DevSecOps & Automation:** CI/CD · GitHub Actions · SAST / DAST · SonarQube · OWASP ZAP · Prometheus · Grafana · SigNoz · Alertmanager · Airflow · n8n · Shell
+- **Data & Storage:** PostgreSQL · pgvector · Neo4j · Redis · Apache Kafka · RabbitMQ · Firebase · Cloud Firestore · ETL
+
 <br/>
+
+---
+
+## 📄 Publication
+
+<table>
+  <tr>
+    <th align="left">Paper</th>
+    <th align="left">Venue</th>
+    <th align="left">Date</th>
+  </tr>
+  <tr>
+    <td><a href="https://www.sciencedirect.com/science/article/abs/pii/S1093326326000641"><strong>Structured Entropy Analysis (SEA)</strong>: A computational framework for latent biomolecular insights beyond conventional descriptors in molecular dynamics simulations</a></td>
+    <td><code>Elsevier</code></td>
+    <td>27 Feb 2026</td>
+  </tr>
+</table>
+
+<br/>
+
+---
+
+## ✍️ Latest writing
+
+<table>
+  <tr>
+    <th align="left">Post</th>
+    <th align="left">Topic</th>
+    <th align="left">Date</th>
+  </tr>
+  <tr>
+    <td><a href="https://www.linkedin.com/posts/per-badasu-3380a9247_dataengineering-apacheairflow-python-share-7518305155553873921-qjkr/"><strong>Independent Multi-Database Backup Pipeline with Apache Airflow</strong></a></td>
+    <td>Fault-tolerant DAG with SSHOperator isolation and branch-based alerting</td>
+    <td>20 Oct 2026</td>
+  </tr>
+  <tr>
+    <td><a href="https://www.linkedin.com/posts/per-badasu-3380a9247_ai-generativeai-mlops-activity-7503579139711508480-sqQ1"><strong>Voice-Native AI Document Assistant</strong></a></td>
+    <td>Voice-first RAG with bidirectional audio streaming and pgvector</td>
+    <td>9 Sep 2026</td>
+  </tr>
+  <tr>
+    <td><a href="https://www.linkedin.com/posts/per-badasu-3380a9247_python-fastapi-websockets-activity-7386785544346705920-FB3M"><strong>Real-Time Streaming Multi-Agent System</strong></a></td>
+    <td>Planner → Executor → Aggregator with async Redis state</td>
+    <td>22 Oct 2025</td>
+  </tr>
+  <tr>
+    <td><a href="https://www.linkedin.com/posts/per-badasu-3380a9247_fastapi-hls-abr-activity-7386411144871305216-rGLB"><strong>Adaptive Bitrate (ABR) Streaming Backend</strong></a></td>
+    <td>HLS manifests and media segments that adapt to network conditions</td>
+    <td>21 Oct 2025</td>
+  </tr>
+  <tr>
+    <td><a href="https://www.linkedin.com/posts/per-badasu-3380a9247_devops-sre-monitoring-ugcPost-7198256116865097728-0Qhk/"><strong>Grafana, Prometheus &amp; Alertmanager in Production</strong></a></td>
+    <td>An on-prem monitoring stack that keeps SRE teams ahead of downtime</td>
+    <td>20 May 2024</td>
+  </tr>
+</table>
+
+<br/>
+
+---
+
+## 📊 GitHub activity
+
+<div align="center">
+
+<table>
+  <tr>
+    <td><img src="https://github-readme-stats.vercel.app/api?username=cyril-pierro&show_icons=true&hide_border=true&bg_color=07080C&title_color=BEF264&icon_color=67E8F9&text_color=9AA1AD&rank_icon=github" alt="GitHub stats for cyril-pierro" /></td>
+    <td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cyril-pierro&layout=compact&hide_border=true&bg_color=07080C&title_color=BEF264&text_color=9AA1AD&langs_count=8" alt="Top languages" /></td>
+  </tr>
+</table>
+
+<img src="https://streak-stats.demolab.com?user=cyril-pierro&hide_border=true&background=07080C&ring=BEF264&fire=BEF264&currStreakLabel=BEF264&currStreakNum=BEF264&sideNums=67E8F9&sideLabels=9AA1AD&dates=6A7280&stroke=1F2430" alt="GitHub streak" />
+
+</div>
+
+<br/>
+
+---
+
+## 🖥️ per@devbox
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/cyril-pierro/cyril-pierro/main/assets/terminal.svg" alt="Terminal profile: per@devbox, Full-Stack and AI Engineering, 6+ years shipping software, Python TypeScript Go, RAG multi-agent LangChain PyTorch, AWS Azure Docker Kubernetes Terraform" width="100%" />
+</div>
+
+<br/>
+
+---
+
+<div align="center">
+
+<strong>Building backend or AI systems? <a href="mailto:peter.badasu10@gmail.com?subject=Role%20for%20Per%20Badasu">Let's talk.</a></strong>
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/cyril-pierro/cyril-pierro/main/assets/footer.svg" alt="Let's build software that scales. peter.badasu10@gmail.com" width="100%" />
+
+</div>

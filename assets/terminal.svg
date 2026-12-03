@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="440" viewBox="0 0 1100 440" role="img" aria-label="Terminal profile for per@devbox: full-stack and AI engineer with 6 plus years shipping software">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0c12"/>
+      <stop offset="1" stop-color="#07080c"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#bef264" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#bef264" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#67e8f9" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#67e8f9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mono" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#bef264"/>
+      <stop offset="1" stop-color="#67e8f9"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect width="1100" height="440" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1100" height="440" fill="url(#bg)"/>
+    <rect width="1100" height="440" fill="url(#grid)"/>
+    <circle cx="90" cy="70" r="260" fill="url(#glowA)"/>
+    <circle cx="820" cy="300" r="280" fill="url(#glowB)"/>
+
+    <rect x="0" y="0" width="1100" height="50" fill="#ffffff" fill-opacity="0.02"/>
+    <line x1="0" y1="50" x2="1100" y2="50" stroke="#ffffff" stroke-opacity="0.08"/>
+    <circle cx="28" cy="25" r="6" fill="#ff5f57"/>
+    <circle cx="48" cy="25" r="6" fill="#febc2e"/>
+    <circle cx="68" cy="25" r="6" fill="#28c840"/>
+    <text x="92" y="29" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#6a7280">per@devbox — ~/portfolio</text>
+    <circle cx="948" cy="25" r="4" fill="#bef264">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="1060" y="29" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#bef264">open to work</text>
+
+    <text x="42" y="92" font-family="ui-monospace, monospace" font-size="16" font-weight="700" fill="#bef264">per@devbox</text>
+    <text x="150" y="92" font-family="ui-monospace, monospace" font-size="16" fill="#3a4150">~</text>
+    <text x="176" y="92" font-family="ui-monospace, monospace" font-size="16" fill="#67e8f9">neofetch</text>
+    <line x1="42" y1="108" x2="620" y2="108" stroke="#ffffff" stroke-opacity="0.08"/>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5">
+      <text x="42" y="140" fill="#bef264">OS</text>
+      <text x="150" y="140" fill="#9aa1ad">Full-Stack &amp; AI Engineering</text>
+      <text x="42" y="172" fill="#bef264">Uptime</text>
+      <text x="150" y="172" fill="#9aa1ad">6+ years shipping software</text>
+      <text x="42" y="204" fill="#bef264">Shell</text>
+      <text x="150" y="204" fill="#9aa1ad">Python · TypeScript · Go</text>
+      <text x="42" y="236" fill="#bef264">Focus</text>
+      <text x="150" y="236" fill="#9aa1ad">Backend · AI Systems · DevSecOps</text>
+      <text x="42" y="268" fill="#bef264">AI</text>
+      <text x="150" y="268" fill="#9aa1ad">RAG · Multi-agent · LangChain · PyTorch</text>
+      <text x="42" y="300" fill="#bef264">Cloud</text>
+      <text x="150" y="300" fill="#9aa1ad">AWS · Azure · Docker · Kubernetes · Terraform</text>
+      <text x="42" y="332" fill="#bef264">Data</text>
+      <text x="150" y="332" fill="#9aa1ad">PostgreSQL · pgvector · Redis · Kafka · Neo4j</text>
+      <text x="42" y="364" fill="#bef264">Site</text>
+      <text x="150" y="364" fill="#67e8f9">cyril-pierro-ten.vercel.app</text>
+      <text x="42" y="396" fill="#bef264">Mail</text>
+      <text x="150" y="396" fill="#9aa1ad">peter.badasu10@gmail.com</text>
+
+      <text x="42" y="424" fill="#3a4150">■</text>
+      <text x="60" y="424" fill="#c4b5fd">■</text>
+      <text x="78" y="424" fill="#67e8f9">■</text>
+      <text x="96" y="424" fill="#bef264">■</text>
+      <text x="114" y="424" fill="#f4f5f7">■</text>
+    </g>
+
+    <circle cx="850" cy="245" r="128" fill="none" stroke="#ffffff" stroke-opacity="0.13" stroke-dasharray="4 8"/>
+    <circle cx="850" cy="245" r="100" fill="none" stroke="#ffffff" stroke-opacity="0.10"/>
+    <circle cx="850" cy="245" r="76" fill="url(#mono)"/>
+    <text x="850" y="247" text-anchor="middle" dominant-baseline="central" font-family="Inter, 'SF Pro Display', sans-serif" font-size="46" font-weight="800" letter-spacing="-1" fill="#07080c">PB</text>
+    <circle cx="850" cy="117" r="5" fill="#bef264"/>
+    <circle cx="950" cy="245" r="4" fill="#67e8f9"/>
+    <circle cx="850" cy="373" r="4" fill="#c4b5fd"/>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1099" height="439" rx="19.5" fill="none" stroke="#ffffff" stroke-opacity="0.10"/>
+</svg>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Per Badasu, Senior Software Engineer building scalable backends, modern web apps and production AI systems">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07080c"/>
+      <stop offset="1" stop-color="#0a0c12"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#bef264" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#bef264" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#67e8f9" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#67e8f9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowC" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#c4b5fd" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#c4b5fd" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#bef264"/>
+      <stop offset="0.55" stop-color="#67e8f9"/>
+      <stop offset="1" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <linearGradient id="mono" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#bef264"/>
+      <stop offset="1" stop-color="#67e8f9"/>
+    </linearGradient>
+    <clipPath id="frame">
+      <rect width="1200" height="380" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="380" fill="url(#bg)"/>
+    <rect width="1200" height="380" fill="url(#grid)"/>
+    <circle cx="110" cy="40" r="330" fill="url(#glowA)"/>
+    <circle cx="1090" cy="110" r="310" fill="url(#glowB)"/>
+    <circle cx="880" cy="430" r="280" fill="url(#glowC)"/>
+
+    <rect x="64" y="50" width="242" height="34" rx="17" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.12"/>
+    <circle cx="86" cy="67" r="4" fill="#bef264">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="100" y="71.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="2.2" fill="#9aa1ad">AVAILABLE FOR NEW WORK</text>
+
+    <text x="64" y="176" font-family="Inter, 'SF Pro Display', 'Segoe UI', sans-serif" font-size="78" font-weight="800" letter-spacing="-2.5" fill="url(#name)">Per Badasu</text>
+    <text x="66" y="218" font-family="Inter, 'SF Pro Display', 'Segoe UI', sans-serif" font-size="23" font-weight="500" fill="#f4f5f7" fill-opacity="0.92">Senior Software Engineer · Full-Stack &amp; AI Engineer</text>
+    <text x="66" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" letter-spacing="1" fill="#9aa1ad">Backend · Frontend · AI Systems · DevSecOps · Cloud Infrastructure</text>
+
+    <rect x="64" y="282" width="660" height="62" rx="14" fill="#ffffff" fill-opacity="0.035" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="88" y="309" font-family="Inter, sans-serif" font-size="22" font-weight="700" fill="#bef264">6+</text>
+    <text x="88" y="328" font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="1.4" fill="#6a7280">YEARS SHIPPING</text>
+    <text x="250" y="309" font-family="Inter, sans-serif" font-size="22" font-weight="700" fill="#67e8f9">10</text>
+    <text x="250" y="328" font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="1.4" fill="#6a7280">FEATURED BUILDS</text>
+    <text x="412" y="309" font-family="Inter, sans-serif" font-size="22" font-weight="700" fill="#c4b5fd">3</text>
+    <text x="412" y="328" font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="1.4" fill="#6a7280">CORE DISCIPLINES</text>
+    <text x="574" y="309" font-family="Inter, sans-serif" font-size="22" font-weight="700" fill="#bef264">20+</text>
+    <text x="574" y="328" font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="1.4" fill="#6a7280">TECHNOLOGIES</text>
+
+    <circle cx="965" cy="182" r="118" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-dasharray="4 8"/>
+    <circle cx="965" cy="182" r="92" fill="none" stroke="#ffffff" stroke-opacity="0.10"/>
+    <circle cx="965" cy="182" r="70" fill="url(#mono)"/>
+    <text x="965" y="184" text-anchor="middle" dominant-baseline="central" font-family="Inter, 'SF Pro Display', sans-serif" font-size="44" font-weight="800" letter-spacing="-1" fill="#07080c">PB</text>
+    <circle cx="965" cy="64" r="5" fill="#bef264"/>
+    <circle cx="1057" cy="182" r="4" fill="#67e8f9"/>
+    <circle cx="965" cy="300" r="4" fill="#c4b5fd"/>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#f4f5f7">
+      <rect x="792" y="84" width="94" height="30" rx="15" fill="#0a0c12" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.14"/>
+      <text x="839" y="103" text-anchor="middle">FastAPI</text>
+      <rect x="1052" y="152" width="70" height="30" rx="15" fill="#0a0c12" fill-opacity="0.72" stroke="#67e8f9" stroke-opacity="0.32"/>
+      <text x="1087" y="171" text-anchor="middle" fill="#67e8f9">RAG</text>
+      <rect x="806" y="286" width="60" height="30" rx="15" fill="#0a0c12" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.14"/>
+      <text x="836" y="305" text-anchor="middle">Go</text>
+      <rect x="1054" y="290" width="72" height="30" rx="15" fill="#0a0c12" fill-opacity="0.72" stroke="#bef264" stroke-opacity="0.32"/>
+      <text x="1090" y="309" text-anchor="middle" fill="#bef264">AWS</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="379" rx="23.5" fill="none" stroke="#ffffff" stroke-opacity="0.10"/>
+</svg>

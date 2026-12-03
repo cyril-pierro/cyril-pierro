@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Let's build software that scales. Contact peter.badasu10@gmail.com">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07080c"/>
+      <stop offset="1" stop-color="#0a0c12"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#bef264" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#bef264" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#bef264" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#67e8f9" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#c4b5fd" stop-opacity="0.5"/>
+    </linearGradient>
+    <clipPath id="frame">
+      <rect width="1200" height="150" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="150" fill="url(#bg)"/>
+    <rect width="1200" height="150" fill="url(#grid)"/>
+    <circle cx="600" cy="10" r="260" fill="url(#glowA)"/>
+
+    <path d="M0 116 C 120 96, 240 138, 360 120 S 600 92, 720 116 S 960 140, 1080 118 S 1160 104, 1200 112 L1200 150 L0 150 Z" fill="url(#wave)"/>
+
+    <text x="600" y="56" text-anchor="middle" font-family="Inter, 'SF Pro Display', 'Segoe UI', sans-serif" font-size="27" font-weight="700" letter-spacing="-0.4" fill="#f4f5f7">Let's build software that scales.</text>
+    <text x="600" y="84" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#9aa1ad">peter.badasu10@gmail.com · cyril-pierro-ten.vercel.app</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="149" rx="23.5" fill="none" stroke="#ffffff" stroke-opacity="0.10"/>
+</svg>
