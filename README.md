@@ -27,7 +27,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3>🏗️ I build backends that scale</h3>
-      <p><strong>6+ years</strong> designing REST APIs, microservices and distributed systems — event-driven flows, async processing and hardened auth. I ship Python (FastAPI, Django), Go and Node services that hold up in production, from schema design to deployment.</p>
+      <p><strong>6+ years</strong> designing REST APIs, microservices and distributed systems — event-driven flows, real-time stream processing with Kafka, async processing and hardened auth. I ship Python (FastAPI, Django), Go and Node services that hold up in production, from schema design to deployment.</p>
     </td>
     <td width="50%" valign="top">
       <h3>🤖 I ship AI to production</h3>
@@ -119,6 +119,7 @@
 - 🏢 **Now:** Senior Software Engineer with **6+ years** designing and delivering scalable software, backend services and APIs, distributed systems, and AI-powered solutions across diverse industries.
 - 🚀 **Shipped:** Live production platforms — food ordering, recruitment and a Sage-based trading ERP — across the full lifecycle, from requirements and architecture to deployment automation and production support.
 - 🧠 **Building:** Production-grade AI — voice RAG assistants, multi-agent orchestration and evaluation frameworks that keep answers measurable.
+- 🌊 **Streaming:** Setting up and processing streaming data with **Kafka → Kafka Connect → ksqlDB**, writing ksqlDB streams and queries that compile to Kafka Streams topologies.
 - 📄 **Published:** <em>Structured Entropy Analysis (SEA)</em> in Elsevier, February 2026.
 - 🧭 **Principles:** design for failure · ship in small increments · observability first · secure by default.
 - 🌍 **Looking for:** senior backend / AI engineering roles — remote-friendly, with deep work on distributed systems and applied AI.
@@ -151,7 +152,21 @@
 - **Frontend & Mobile:** React · Next.js · TypeScript · React Native · Hooks & state · Accessibility
 - **Cloud & Infrastructure:** AWS · Azure · Docker · Kubernetes · Terraform · Ansible · IAM · Cloud governance
 - **DevSecOps & Automation:** CI/CD · GitHub Actions · SAST / DAST · SonarQube · OWASP ZAP · Prometheus · Grafana · SigNoz · Alertmanager · Airflow · n8n · Shell
-- **Data & Storage:** PostgreSQL · pgvector · Neo4j · Redis · Apache Kafka · RabbitMQ · Firebase · Cloud Firestore · ETL
+- **Data & Streaming:** PostgreSQL · pgvector · Neo4j · Redis · Apache Kafka · Kafka Connect · ksqlDB · Kafka Streams · RabbitMQ · Firebase · Cloud Firestore · ETL
+- **Testing & Performance:** Load, volume & stress testing · Locust · Apache JMeter · performance benchmarking · bottleneck analysis
+- **Collaboration & Delivery:** Scrum · Jira
+
+<br/>
+
+---
+
+## 🧪 Streaming pipeline
+
+```text
+Kafka → Kafka Connect → ksqlDB → ksqlDB streams & queries
+```
+
+ksqlDB compiles the SQL queries into **Kafka Streams topologies** under the hood — so the streaming pipeline runs as native, fault-tolerant stream processors on Kafka.
 
 <br/>
 

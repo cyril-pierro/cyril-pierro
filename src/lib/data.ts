@@ -364,9 +364,9 @@ export const skills: Skill[] = [
     size: "regular",
   },
   {
-    title: "DevSecOps & Automation",
+    title: "DevSecOps & Delivery",
     description:
-      "Secure pipelines from commit to production, with the observability to know what shipped and how it behaves.",
+      "Secure pipelines from commit to production, with the observability to know what shipped and how it behaves — delivered iteratively in Scrum with Jira.",
     tags: [
       "CI/CD",
       "Git",
@@ -381,27 +381,49 @@ export const skills: Skill[] = [
       "Airflow",
       "n8n",
       "Shell",
+      "Scrum",
+      "Jira",
     ],
     icon: "shield",
     size: "regular",
   },
   {
-    title: "Data & Storage",
+    title: "Data & Streaming",
     description:
-      "Schema design, optimisation, and the messaging layer that moves data reliably between services.",
+      "Schema design, optimisation, and streaming pipelines — Kafka to Kafka Connect to ksqlDB, where SQL compiles down to Kafka Streams topologies.",
     tags: [
       "PostgreSQL",
       "pgvector",
       "Neo4j",
       "Redis",
       "Apache Kafka",
+      "Kafka Connect",
+      "ksqlDB",
+      "Kafka Streams",
+      "Stream processing",
       "RabbitMQ",
       "Firebase",
       "Cloud Firestore",
       "ETL",
     ],
     icon: "database",
-    size: "full",
+    size: "wide",
+  },
+  {
+    title: "Testing & Performance",
+    description:
+      "Load, volume, and stress testing that finds the breaking point before production does — measured and benchmarked with Locust and Apache JMeter.",
+    tags: [
+      "Load testing",
+      "Volume testing",
+      "Stress testing",
+      "Locust",
+      "Apache JMeter",
+      "Performance benchmarking",
+      "Bottleneck analysis",
+    ],
+    icon: "nodes",
+    size: "wide",
   },
 ];
 
