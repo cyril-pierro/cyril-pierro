@@ -1,4 +1,9 @@
-export type Category = "AI & ML" | "Backend" | "Cloud & DevOps" | "Company Work";
+export type Category =
+  | "AI & ML"
+  | "Backend"
+  | "Cloud & DevOps"
+  | "Data Engineering"
+  | "Company Work";
 
 export type Project = {
   index: string;
@@ -151,6 +156,24 @@ export const projects: Project[] = [
   },
   {
     index: "10",
+    slug: "streaming-data-pipeline",
+    name: "Real-Time Streaming Data Pipeline",
+    category: "Data Engineering",
+    tagline: "Kafka Connect and ksqlDB stream processing",
+    description:
+      "A streaming data pipeline that ingests events through Kafka and Kafka Connect, then processes them continuously in ksqlDB. Each SQL query compiles into a Kafka Streams topology, giving fault-tolerant stream processing without hand-written consumer code.",
+    highlights: [
+      "Kafka ingestion",
+      "Kafka Connect integrations",
+      "ksqlDB streams & queries",
+      "Kafka Streams topologies",
+    ],
+    tags: ["Apache Kafka", "Kafka Connect", "ksqlDB", "Kafka Streams", "Stream processing"],
+    size: "wide",
+    art: "agents",
+  },
+  {
+    index: "11",
     slug: "sage-trading-distribution",
     name: "Sage Trading Distribution System",
     category: "Company Work",
@@ -174,6 +197,7 @@ export const categories = [
   "AI & ML",
   "Backend",
   "Cloud & DevOps",
+  "Data Engineering",
   "Company Work",
 ] as const;
 

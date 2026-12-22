@@ -104,6 +104,11 @@
     <td><code>Production web app</code> <code>Recruitment</code></td>
   </tr>
   <tr>
+    <td><strong>🌊 Real-Time Streaming Data Pipeline</strong></td>
+    <td>Streaming data operations with Kafka, Kafka Connect and ksqlDB — SQL queries compiled into Kafka Streams topologies.</td>
+    <td><code>Apache Kafka</code> <code>Kafka Connect</code> <code>ksqlDB</code> <code>Kafka Streams</code></td>
+  </tr>
+  <tr>
     <td><strong>📊 Sage Trading Distribution System</strong></td>
     <td>Microservice ERP for marketing, sales, trading and accounts, with Odoo storing cargo, trading and payment data.</td>
     <td><code>Odoo</code> <code>Microservices</code> <code>ERP</code></td>
