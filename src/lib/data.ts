@@ -388,10 +388,12 @@ export const skills: Skill[] = [
     size: "regular",
   },
   {
-    title: "Data & Streaming",
+    title: "Data Engineering & Streaming",
     description:
-      "Schema design, optimisation, and streaming pipelines — Kafka to Kafka Connect to ksqlDB, where SQL compiles down to Kafka Streams topologies.",
+      "Schema design, optimisation, and streaming data operations — Kafka to Kafka Connect to ksqlDB, where SQL compiles down to Kafka Streams topologies.",
     tags: [
+      "Data Engineering",
+      "Streaming operations",
       "PostgreSQL",
       "pgvector",
       "Neo4j",

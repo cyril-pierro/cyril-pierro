@@ -152,7 +152,7 @@
 - **Frontend & Mobile:** React · Next.js · TypeScript · React Native · Hooks & state · Accessibility
 - **Cloud & Infrastructure:** AWS · Azure · Docker · Kubernetes · Terraform · Ansible · IAM · Cloud governance
 - **DevSecOps & Automation:** CI/CD · GitHub Actions · SAST / DAST · SonarQube · OWASP ZAP · Prometheus · Grafana · SigNoz · Alertmanager · Airflow · n8n · Shell
-- **Data & Streaming:** PostgreSQL · pgvector · Neo4j · Redis · Apache Kafka · Kafka Connect · ksqlDB · Kafka Streams · RabbitMQ · Firebase · Cloud Firestore · ETL
+- **Data Engineering & Streaming:** Data engineering · streaming data operations · Apache Kafka · Kafka Connect · ksqlDB · Kafka Streams · PostgreSQL · pgvector · Neo4j · Redis · RabbitMQ · Firebase · Cloud Firestore · ETL
 - **Testing & Performance:** Load, volume & stress testing · Locust · Apache JMeter · performance benchmarking · bottleneck analysis
 - **Collaboration & Delivery:** Scrum · Jira
 
@@ -160,7 +160,7 @@
 
 ---
 
-## 🧪 Streaming pipeline
+## 🧪 Data engineering & streaming pipeline
 
 ```text
 Kafka → Kafka Connect → ksqlDB → ksqlDB streams & queries
